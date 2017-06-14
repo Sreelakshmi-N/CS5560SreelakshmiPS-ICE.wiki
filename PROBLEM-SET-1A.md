@@ -18,7 +18,7 @@ _Here are a few important tips to get into the system and leverage the Knowledge
 5. Step-by-Step Instructional Guides
 6. Write Better Headlines and Increase the CTR
 
-_The Knowledge Graph enhances Google Search in three main ways to start:_
+**_The Knowledge Graph enhances Google Search in three main ways to start:_**
 
 ### 1. Find the right thing
 Language can be ambiguous—do you mean Taj Mahal the monument, or Taj Mahal the musician? Now Google understands the difference, and can narrow your search results just to the one you mean.
@@ -46,7 +46,18 @@ Open crawl database
 
 Crawling yourself
 
-### _3.What steps are required? Show your own workflow for this task._
+### _3.What steps are required?_
+
+The following diagram shows the steps for constructing knowledge graph
+Step1: Perform NLP operations on the text
+
+Step2: Information Retrieval/Information Extraction
+
+Step 3: Topic Discovery
+
+Step 4: Knowledge Graph Construction
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiPS-ICE/blob/master/KDM-ICE-1/ICE-1A/steps.PNG)
 
 ### _4.What are the challenges?_
 Creating a large knowledge base is actually quite a challenge in part due to the difficulties and subtleties of language and the ethereal transient nature of knowing something (e.g. facts and knowledge are continuously evolving).

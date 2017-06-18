@@ -17,6 +17,8 @@ The data graph is a knowledge based graph in which the leaf node contains the da
 
 # 2. Question Answering:
 
+Question answering (QA), in information retrieval, is the task of automatically answering a question posed in natural language (NL) using either a pre-structured database or a (local or online) collection of natural language documents.
+
 **1. What is the reason for the increased fares on flights to some cities?**
 
 Ans: high fuel prices
@@ -44,3 +46,5 @@ Ans: The fares increased by $6.
 **7. Does the high fuel prices increased the fares on flights?**
 
 Ans: Yes
+
+https://github.com/Sreelakshmi-N/CS5560SreelakshmiPS-ICE/blob/master/KDM-ICE-2/ICE-2A/PS-2A.pdf

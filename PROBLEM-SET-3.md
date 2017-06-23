@@ -37,4 +37,20 @@ Analysis Result: The|DT roses|NNS are|VBP very|RB beautiful|JJ
 
 ### N-Gram
 
-An n-gram is a sequence of n tokens (typically words) for some integer n. •The NGramclass can be used to transform input features into n-grams.•NGramtakes as input a sequence of strings (e.g. the output of a Tokenizer). •The output will consist of a sequence of n-grams where each n-gram is represented by a space-delimited string of n consecutive words
+An n-gram is a sequence of n tokens (typically words) for some integer n. 
+
+•The NGramclass can be used to transform input features into n-grams.
+
+•NGramtakes as input a sequence of strings (e.g. the output of a Tokenizer). 
+
+•The output will consist of a sequence of n-grams where each n-gram is represented by a space-delimited string of n consecutive words
+
+_Example:_
+
+**[input,output]** if n = 2
+
+[(go, sample,  text),(go  sample,  sample  text)]
+
+[(run,  good, health),(run  good, good health)]
+
+[(computer, science,  study),(computer  science,  science  study)]

@@ -4,7 +4,7 @@
 
 ### Classid:17
 
-**Latent Dirichletallocation (LDA)**
+**Latent Dirichlet Allocation (LDA)**
 
 * LDA is a generative  statistical  model that allows sets  of observations to be explained  by unobserved  groups  that explain  why some parts of the data are similar. 
 

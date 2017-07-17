@@ -1,8 +1,8 @@
 # **CS5560 Knowledge Discovery and Management**
 
-###**Name: Sreelakshmi Nandanamudi**
+### **Name: Sreelakshmi Nandanamudi**
 
-###**Classid:17**
+### **Classid:17**
 
 ###  Bernoulli Naive Bayes model
 
@@ -31,7 +31,7 @@ It is used for discrete counts. For example, let’s say,  we have a text classi
 •Dependencies among these cannot be modeled by Naïve Bayesian Classifier
 
 
-**Laplace Smoothing:**
+### **Laplace Smoothing:**
 
 Let c refer to a class (such as Positive or Negative), and let w refer to a token or word.
 
@@ -46,7 +46,7 @@ P(w|c)= (count(w,c)+1)÷(count(c)+|V|+1)(count(w,c)+1)÷(count(c)+|V|+1),
 
 In particular, any unknown word will have probability 1÷count(c)+|V|+1
 
-**Precision and Recall**
+### **Precision and Recall**
 
 In information retrieval, precision is a measure of result relevancy, while recall is a measure of how many truly relevant results are returned. A high area under the curve represents both high recall and high precision, where high precision relates to a low false positive rate, and high recall relates to a low false negative rate. High scores for both show that the classifier is returning accurate results (high precision), as well as returning a majority of all positive results (high recall).
 
